@@ -40,28 +40,33 @@ web        React · Node.js · Express · Django · Flask · MongoDB
 
 ## `~/archive`
 
-<details>
-<summary><b>Open the web, Java and university projects</b></summary>
+Earlier web, Java and university projects, triaged.
 
-### Featured
+**`P1`** Closest to security and systems
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Car dealership reviews](https://github.com/Maciej-entr/xrwvm-fullstack_developer_capstone) | Dealer search and reviews, with the mood of each review (IBM capstone) | React, Django, Node.js, MongoDB |
-| [Solvro Cocktails](https://github.com/Maciej-entr/Solvro-Application-Project) | Cocktail browser on a public API | React |
-| [Little Lemon](https://github.com/Maciej-entr/Portfolio-project-little-lemon) | Restaurant site with table booking (Meta certificate) | React |
-| [Email monitoring](https://github.com/Maciej-entr/Practice-Application-Project) | Mailbox filter and its website | Python, React |
-| [Packing simulator](https://github.com/Maciej-entr/Optimized-package-manager) | Packs parcels into containers | Java |
-| [My portfolio](https://github.com/Maciej-entr/My-Portfolio-React) | Personal site | React |
+| [Email monitoring](https://github.com/Maciej-entr/Practice-Application-Project) | Watches a mailbox, picks out flagged messages, saves their attachments and copies them to their own folder. Comes with its own website | Python, IMAP, React |
+| [Car dealership reviews](https://github.com/Maciej-entr/xrwvm-fullstack_developer_capstone) | Dealer search and reviews, with a service that judges the mood of each review (IBM capstone) | Django, Node.js, React, MongoDB, Docker, Kubernetes |
+| [C against assembly](https://github.com/Maciej-entr/school) | Times the same arithmetic in C and in assembly, then runs a calculation on 100 million values with SSE, four at a time | C, x86 assembly |
+| [ZD537 microcomputer](https://github.com/Maciej-entr/ZD537-Microcomputer) | Keypad, display, clock and memory programs that run straight on the hardware | 8051 assembly |
+| [Packing simulator](https://github.com/Maciej-entr/Optimized-package-manager) | Chooses the best container for each parcel and shows how well the space is used | Java |
 
-### By topic
+**`P2`** Solid web work
 
-| Topic | Repositories |
+| Area | Projects |
 | --- | --- |
-| Back end | [URL shortener](https://github.com/Maciej-entr/url-shortner), [REST API in Express](https://github.com/Maciej-entr/FIRST-REST-API), [API in Flask](https://github.com/Maciej-entr/my-first-api-python-flask) |
-| Front end | [Twelve React apps](https://github.com/Maciej-entr/Projects), [Web projects](https://github.com/Maciej-entr/Projects2), [Portfolio without a framework](https://github.com/Maciej-entr/Portfolio-html-css-js), [Gemini clone](https://github.com/Maciej-entr/Gemini-Clone), [ChatGPT clone](https://github.com/Maciej-entr/ChatGPT-clone), [Live Docs, unfinished](https://github.com/Maciej-entr/Next.js-first-project) |
-| University | [Java, C and assembly](https://github.com/Maciej-entr/school), [ZD537 microcomputer](https://github.com/Maciej-entr/ZD537-Microcomputer) |
-| IBM Full-Stack programme | [Plant shop](https://github.com/Maciej-entr/e-plantShopping), [Book reviews API](https://github.com/Maciej-entr/expressBookReviews), [Emotion detector](https://github.com/Maciej-entr/oaqjp-final-project-emb-ai), [Online course app](https://github.com/Maciej-entr/tfjzl-final-cloud-app-with-database), [Interest calculator](https://github.com/Maciej-entr/IBM-Part-one-final-project) |
+| Apps | [Solvro Cocktails](https://github.com/Maciej-entr/Solvro-Application-Project) · [Little Lemon](https://github.com/Maciej-entr/Portfolio-project-little-lemon) (Meta certificate) · [My portfolio](https://github.com/Maciej-entr/My-Portfolio-React) |
+| Back end | [URL shortener](https://github.com/Maciej-entr/url-shortner) · [Book reviews API with login](https://github.com/Maciej-entr/expressBookReviews) · [Online course exams](https://github.com/Maciej-entr/tfjzl-final-cloud-app-with-database) · [Emotion detector](https://github.com/Maciej-entr/oaqjp-final-project-emb-ai) |
+
+<details>
+<summary><b><code>P3</code> Where I started: practice and first projects</b></summary>
+
+| Area | Projects |
+| --- | --- |
+| Collections | [Twelve React apps](https://github.com/Maciej-entr/Projects) · [Web projects](https://github.com/Maciej-entr/Projects2) · [Portfolio without a framework](https://github.com/Maciej-entr/Portfolio-html-css-js) |
+| Interface studies | [Gemini clone](https://github.com/Maciej-entr/Gemini-Clone) · [ChatGPT clone](https://github.com/Maciej-entr/ChatGPT-clone) · [Live Docs, unfinished](https://github.com/Maciej-entr/Next.js-first-project) |
+| First steps | [REST API in Express](https://github.com/Maciej-entr/FIRST-REST-API) · [API in Flask](https://github.com/Maciej-entr/my-first-api-python-flask) · [Plant shop](https://github.com/Maciej-entr/e-plantShopping) · [Interest calculator](https://github.com/Maciej-entr/IBM-Part-one-final-project) |
 
 </details>
 
