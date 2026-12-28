@@ -91,6 +91,7 @@ In development.
 
 ## Certificates and languages
 
+- Cisco CCNA
 - IBM Full-Stack Software Developer
 - Meta Front-End Developer
 - Cambridge C1 Advanced (CAE)
