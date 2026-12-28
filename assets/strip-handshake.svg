@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" role="img" aria-label="Two machines exchange keys and open a secure channel">
+<style>@keyframes a1{0%{opacity:0}58%{opacity:0}61%{opacity:1}92%{opacity:1}95%{opacity:0}100%{opacity:0}}@keyframes a2{0%{transform:translate(40px,30px);opacity:0}4%{transform:translate(40px,30px);opacity:0}4.8%{opacity:1}27.2%{opacity:1}28%{transform:translate(1160px,30px)}28%{opacity:0}100%{transform:translate(1160px,30px);opacity:0}}@keyframes a3{0%{transform:translate(1160px,30px);opacity:0}32%{transform:translate(1160px,30px);opacity:0}32.8%{opacity:1}55.2%{opacity:1}56%{transform:translate(40px,30px)}56%{opacity:0}100%{transform:translate(40px,30px);opacity:0}}@keyframes a4{0%{opacity:0}58%{opacity:0}61%{opacity:1}92%{opacity:1}95%{opacity:0}100%{opacity:0}}@keyframes a5{0%{opacity:0}58%{opacity:0}61%{opacity:1}92%{opacity:1}95%{opacity:0}100%{opacity:0}}text{font-family:I,system-ui,sans-serif}.m{font-family:M,ui-monospace,monospace;font-weight:500}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M40 30L1160 30" fill="none" stroke="#6f8ea6" stroke-width="1.5" opacity=".55" stroke-dasharray="6 8"/>
+<path d="M40 30L1160 30" fill="none" stroke="#63b3d9" stroke-width="3" style="animation:a1 10s linear 0s infinite both"/>
+<circle r="5" fill="#63b3d9" opacity="0" style="animation:a2 10s linear 0s infinite both"/>
+<circle r="5" fill="#63b3d9" opacity="0" style="animation:a3 10s linear 0s infinite both"/>
+<circle cx="24" cy="30" r="13" fill="none" stroke="#6f8ea6" stroke-width="2.5"/><circle cx="24" cy="30" r="6" fill="#63b3d9" style="animation:a4 10s linear 0s infinite both"/>
+<circle cx="1176" cy="30" r="13" fill="none" stroke="#6f8ea6" stroke-width="2.5"/><circle cx="1176" cy="30" r="6" fill="#63b3d9" style="animation:a5 10s linear 0s infinite both"/>
+</svg>

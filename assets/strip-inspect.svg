@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" role="img" aria-label="Traffic passes a checkpoint and one packet is stopped">
+<style>@keyframes a1{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}99.2%{opacity:1}100%{transform:translate(1200px,30px)}100%{opacity:0}}@keyframes a2{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}99.2%{opacity:1}100%{transform:translate(1200px,30px)}100%{opacity:0}}@keyframes a3{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}99.2%{opacity:1}100%{transform:translate(1200px,30px)}100%{opacity:0}}@keyframes a4{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}99.2%{opacity:1}100%{transform:translate(1200px,30px)}100%{opacity:0}}@keyframes a5{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}99.2%{opacity:1}100%{transform:translate(1200px,30px)}100%{opacity:0}}@keyframes a6{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}99.2%{opacity:1}100%{transform:translate(1200px,30px)}100%{opacity:0}}@keyframes a7{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}99.2%{opacity:1}100%{transform:translate(1200px,30px)}100%{opacity:0}}@keyframes a8{0%{transform:translate(0px,30px);opacity:0}0.8%{opacity:1}48.2%{opacity:1}49%{transform:translate(586px,30px)}49%{opacity:0}100%{transform:translate(586px,30px);opacity:0}}@keyframes a9{0%{opacity:0}48%{opacity:0}50%{opacity:1}58%{opacity:0}100%{opacity:0}}text{font-family:I,system-ui,sans-serif}.m{font-family:M,ui-monospace,monospace;font-weight:500}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M0 30L1200 30" fill="none" stroke="#6f8ea6" stroke-width="1.5" opacity=".55"/>
+<circle r="4" fill="#6f8ea6" opacity="0" style="animation:a1 14s linear 0s infinite both"/>
+<circle r="4" fill="#6f8ea6" opacity="0" style="animation:a2 14s linear -2s infinite both"/>
+<circle r="4" fill="#6f8ea6" opacity="0" style="animation:a3 14s linear -4s infinite both"/>
+<circle r="4" fill="#6f8ea6" opacity="0" style="animation:a4 14s linear -6s infinite both"/>
+<circle r="4" fill="#6f8ea6" opacity="0" style="animation:a5 14s linear -8s infinite both"/>
+<circle r="4" fill="#6f8ea6" opacity="0" style="animation:a6 14s linear -10s infinite both"/>
+<circle r="4" fill="#6f8ea6" opacity="0" style="animation:a7 14s linear -12s infinite both"/>
+<circle r="5" fill="#e2685f" opacity="0" style="animation:a8 14s linear -1s infinite both"/>
+<rect x="588" y="12" width="24" height="36" rx="5" fill="none" stroke="#6f8ea6" stroke-width="2.5"/>
+<rect x="588" y="12" width="24" height="36" rx="5" fill="#e2685f" fill-opacity=".35" stroke="#e2685f" stroke-width="2.5" opacity="0" style="animation:a9 14s linear -1s infinite both"/>
+</svg>
