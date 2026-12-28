@@ -48,6 +48,9 @@ Finds secret leaks in ML-KEM code and weak post-quantum setups in clusters.
 **Status:** 4 of 8 steps done. Finds two known, published leaks and names the line. Tested on 252 builds
 and an 18-service lab.
 
+**Also building: MFM**, a machine learning system that forecasts crypto market volatility and regimes.
+In development.
+
 <img src="assets/strip-encrypt.svg" width="100%" alt="">
 
 ## Earlier projects
